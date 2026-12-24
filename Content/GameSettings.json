@@ -3,7 +3,7 @@
 	"TypeName": "FlaxEditor.Content.Settings.GameSettings",
 	"EngineBuild": 6167,
 	"Data": {
-	"ProductName": "Example Plugin",
+	"ProductName": "Flax Jolt",
 	"CompanyName": "Flax",
 	"Version": "1.0",
 	"FirstScene": "00000000000000000000000000000000"

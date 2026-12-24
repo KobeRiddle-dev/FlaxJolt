@@ -1,3 +1,3 @@
-# Example Plugin for Flax
+# FlaxJolt
 
-Example plugin project for Flax Engine. To learn more see the related documentation [here](https://docs.flaxengine.com/manual/scripting/plugins/index.html).
+A Jolt physics backend for Flax Engine.

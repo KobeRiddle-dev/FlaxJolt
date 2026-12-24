@@ -1,26 +1,26 @@
 using System;
 using FlaxEngine;
 
-namespace ExamplePlugin
+namespace FlaxJolt
 {
     /// <summary>
     /// The sample game plugin.
     /// </summary>
     /// <seealso cref="FlaxEngine.GamePlugin" />
-    public class MyPlugin : GamePlugin
+    public class FlaxJolt : GamePlugin
     {
         /// <inheritdoc />
-        public MyPlugin()
+        public FlaxJolt()
         {
             _description = new PluginDescription
             {
-                Name = "My Plugin",
+                Name = "Flax Jolt",
                 Category = "Other",
                 Author = "Flax Engine",
                 AuthorUrl = null,
                 HomepageUrl = null,
-                RepositoryUrl = "https://github.com/FlaxEngine/ExamplePlugin",
-                Description = "This is an example plugin project.",
+                RepositoryUrl = "https://github.com/KobeRiddle-dev/FlaxJolt",
+                Description = "A Jolt physics backend for Flax Engine.",
                 Version = new Version(1, 0),
                 IsAlpha = false,
                 IsBeta = false,

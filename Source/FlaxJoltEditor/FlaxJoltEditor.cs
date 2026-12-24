@@ -3,25 +3,25 @@ using FlaxEditor;
 using FlaxEditor.GUI;
 using FlaxEngine;
 
-namespace ExamplePlugin
+namespace FlaxJolt
 {
 	/// <summary>
-	/// The sample editor plugin using <see cref="MyPlugin"/>.
+	/// The sample editor plugin using <see cref="FlaxJolt"/>.
 	/// </summary>
 	/// <seealso cref="FlaxEditor.EditorPlugin" />
-	public class MyPluginEditor : EditorPlugin
+	public class FlaxJoltEditor : EditorPlugin
     {
         private ToolStripButton _button;
 
         /// <inheritdoc />
-        public override Type GamePluginType => typeof(MyPlugin);
+        public override Type GamePluginType => typeof(FlaxJolt);
 
         /// <inheritdoc />
         public override void InitializeEditor()
         {
             base.InitializeEditor();
 
-            _button = Editor.UI.ToolStrip.AddButton("My Plugin");
+            _button = Editor.UI.ToolStrip.AddButton("Flax Jolt");
             _button.Clicked += () => MessageBox.Show("Button clicked!");
         }
 

@@ -1,10 +1,10 @@
 {
-	"Name": "Example Plugin",
-	"Version": "1.0",
+	"Name": "Flax Jolt",
+	"Version": "0.1",
 	"Company": "",
 	"Copyright": "",
-	"GameTarget": "ExamplePluginTarget",
-	"EditorTarget": "ExamplePluginEditorTarget",
+	"GameTarget": "FlaxJoltTarget",
+	"EditorTarget": "FlaxJoltEditorTarget",
 	"References": [
 		{
 			"Name": "$(EnginePath)/Flax.flaxproj"
